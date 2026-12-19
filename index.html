@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>POP-UP WORLD — Livre pop-up 3D</title>
+  <script type="module" crossorigin src="/livre-pop-up-3d/assets/index-TfxIB5H2.js"></script>
+  <link rel="stylesheet" crossorigin href="/livre-pop-up-3d/assets/index-Dp6f-m9X.css">
+</head>
+<body>
+  <div id="app">
+    <canvas id="scene"></canvas>
+
+    <div id="loading-screen">
+      <div class="loading-inner">
+        <div class="loading-title">POP&#8209;UP&nbsp;WORLD</div>
+        <div class="loading-bar"><div class="loading-bar-fill" id="loading-fill"></div></div>
+        <div class="loading-label">Préparation du livre&hellip;</div>
+      </div>
+    </div>
+
+    <div id="hint" class="hint">Faites glisser la page</div>
+
+    <div id="ui-bar" class="ui-bar">
+      <button id="first-btn" class="nav-btn nav-end" aria-label="Début du livre" title="Début">&#8676;</button>
+      <button id="prev-btn" class="nav-btn" aria-label="Page précédente">&#8592;</button>
+      <div class="ui-center">
+        <div class="ui-city" id="ui-city">PARIS</div>
+        <div class="ui-country" id="ui-country">FRANCE</div>
+      </div>
+      <button id="next-btn" class="nav-btn" aria-label="Page suivante">&#8594;</button>
+      <button id="last-btn" class="nav-btn nav-end" aria-label="Fin du livre" title="Fin">&#8677;</button>
+    </div>
+
+    <div id="ui-counter" class="ui-counter">01 / 08</div>
+
+    <div id="top-actions" class="top-actions">
+      <button id="fs-btn" class="fs-btn" title="Basculer plein écran / fenêtre normale">⤢ Mode normal</button>
+    </div>
+
+    <div id="debug-panel" class="debug-panel" hidden></div>
+  </div>
+
+</body>
+</html>

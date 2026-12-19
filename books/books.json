@@ -1,0 +1,6 @@
+[
+ {"id": "demo", "title": "Voyage en plein rêve", "subtitle": "Démo test", "author": "Ticomik", "cover": "#e8a63a", "ink": "#6b2a12"},
+ {"id": "bible", "title": "La Bible", "subtitle": "De la crèche à la croix", "author": "", "back": ["Edition Livre Vignette", "Auteur : Teddy LKS"], "cover": "#1f3a6b", "ink": "#f3d27a"},
+ {"id": "besson", "title": "Les films cultes de Luc Besson", "subtitle": "En préparation", "author": "Ticomik", "cover": "#2b2b2b", "ink": "#e7e2d6"},
+ {"id": "reunion", "title": "Les paysages de La Réunion", "subtitle": "En préparation", "author": "Ticomik", "cover": "#2f7d5b", "ink": "#fff3d6"}
+]

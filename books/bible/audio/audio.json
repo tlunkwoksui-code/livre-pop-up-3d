@@ -1,0 +1,32 @@
+{
+ "music": {"1": "musique_1.mp3", "2": "musique_2.mp3", "3": "musique_3.mp3", "4": "musique_4.mp3", "5": "musique_5.mp3"},
+ "amb": {
+  "colombes": "amb/colombes.mp3", "oiseaux_campagne": "amb/oiseaux_campagne.mp3", "village_matin": "amb/village_matin.mp3",
+  "grillons_nuit": "amb/grillons_nuit.mp3", "feu_camp_nuit": "amb/feu_camp_nuit.mp3", "feu": "amb/feu.mp3",
+  "vent_desert": "amb/vent_desert.mp3", "riviere": "amb/riviere.mp3", "lac": "amb/lac.mp3",
+  "quartier_oriental": "amb/quartier_oriental.mp3", "foule_marche": "amb/foule_marche.mp3", "orage": "amb/orage.mp3",
+  "moutons": "amb/moutons.mp3", "nuit_oiseaux": "amb/nuit_oiseaux.mp3"
+ },
+ "pages": [
+  {"narr": "narr_01.mp3", "music": "1", "amb": {"colombes": 0.5, "village_matin": 0.35}},
+  {"narr": "narr_02.mp3", "music": "1", "amb": {"vent_desert": 0.3, "grillons_nuit": 0.3}},
+  {"narr": "narr_03.mp3", "music": "2", "amb": {"grillons_nuit": 0.45, "moutons": 0.2}},
+  {"narr": "narr_04.mp3", "music": "2", "amb": {"feu_camp_nuit": 0.55, "moutons": 0.25}},
+  {"narr": "narr_05.mp3", "music": "2", "amb": {"vent_desert": 0.5}},
+  {"narr": "narr_06.mp3", "music": "3", "amb": {"vent_desert": 0.45}},
+  {"narr": "narr_07.mp3", "music": "3", "amb": {"quartier_oriental": 0.35}},
+  {"narr": "narr_08.mp3", "music": "3", "amb": {"riviere": 0.45, "oiseaux_campagne": 0.25}},
+  {"narr": "narr_09.mp3", "music": "4", "amb": {"vent_desert": 0.7}},
+  {"narr": "narr_10.mp3", "music": "4", "amb": {"lac": 0.55}},
+  {"narr": "narr_11.mp3", "music": "4", "amb": {"foule_marche": 0.3}},
+  {"narr": "narr_12.mp3", "music": "4", "amb": {"oiseaux_campagne": 0.45}},
+  {"narr": "narr_13.mp3", "music": "4", "amb": {"orage": 0.45, "lac": 0.4}},
+  {"narr": "narr_14.mp3", "music": "4", "amb": {"oiseaux_campagne": 0.35, "foule_marche": 0.15}},
+  {"narr": "narr_15.mp3", "music": "4", "amb": {"quartier_oriental": 0.5}},
+  {"narr": "narr_16.mp3", "music": "5", "amb": {"feu": 0.4}},
+  {"narr": "narr_17.mp3", "music": "5", "amb": {"nuit_oiseaux": 0.45, "grillons_nuit": 0.25}},
+  {"narr": "narr_18.mp3", "music": "5", "amb": {"foule_marche": 0.25}},
+  {"narr": "narr_19.mp3", "music": "5", "amb": {"vent_desert": 0.3, "foule_marche": 0.12}},
+  {"narr": "narr_20.mp3", "music": "5", "amb": {"vent_desert": 0.3}}
+ ]
+}
