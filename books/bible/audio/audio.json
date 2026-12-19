@@ -1,4 +1,5 @@
 {
+ "auto": true,
  "music": {"1": "musique_1.mp3", "2": "musique_2.mp3", "3": "musique_3.mp3", "4": "musique_4.mp3", "5": "musique_5.mp3"},
  "amb": {
   "colombes": "amb/colombes.mp3", "oiseaux_campagne": "amb/oiseaux_campagne.mp3", "village_matin": "amb/village_matin.mp3",
