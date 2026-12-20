@@ -1,3 +1,14 @@
 [
- {"id": "bible", "title": "La Bible", "subtitle": "De la crèche à la croix", "author": "", "back": ["Edition Livre Vignette", "Auteur : Teddy LKS"], "cover": "#1f3a6b", "ink": "#f3d27a"}
+ {
+  "id": "bible",
+  "title": "La Bible",
+  "subtitle": "",
+  "author": "",
+  "back": [
+   "Edition Livre Vignette",
+   "Auteur : Teddy LKS"
+  ],
+  "cover": "#1f3a6b",
+  "ink": "#f3d27a"
+ }
 ]
