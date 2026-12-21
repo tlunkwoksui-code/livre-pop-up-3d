@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>POP-UP WORLD — Livre pop-up 3D</title>
-  <script type="module" crossorigin src="/livre-pop-up-3d/assets/index-GsjpKOVr.js"></script>
-  <link rel="stylesheet" crossorigin href="/livre-pop-up-3d/assets/index-DBbFUSdb.css">
+  <script type="module" crossorigin src="/livre-pop-up-3d/assets/index-N2Iopp2s.js"></script>
+  <link rel="stylesheet" crossorigin href="/livre-pop-up-3d/assets/index-t06nDt0F.css">
 </head>
 <body>
   <div id="app">
@@ -31,6 +31,15 @@
       <div id="ui-counter" class="ui-counter">01 / 08</div>
       <button id="next-btn" class="nav-btn" aria-label="Page suivante">&#8594;</button>
       <button id="last-btn" class="nav-btn nav-end" aria-label="Fin du livre" title="Fin">&#8677;</button>
+      <button id="film-btn" class="nav-btn" aria-label="Pellicule des pages" title="Aller à une page (pellicule)">&#127902;</button>
+    </div>
+
+    <div id="filmstrip" class="filmstrip" hidden>
+      <div class="film-head">
+        <input id="film-range" class="film-range" type="range" min="1" max="1" value="1" step="1" aria-label="Choisir la page">
+        <span id="film-label" class="film-label">Page 1</span>
+      </div>
+      <div id="film-row" class="film-row"></div>
     </div>
 
 
