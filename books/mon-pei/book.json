@@ -1,0 +1,64 @@
+{
+ "title": "Mon péi in tablo",
+ "author": "",
+ "cover": "#2f6b3f",
+ "ink": "#e9d3a1",
+ "built": 1797783845,
+ "pages": [
+  {
+   "title": "Page 1",
+   "subtitle": "",
+   "paper": {
+    "color": "#e9d7a8"
+   },
+   "sky": "#cfeaff",
+   "skyTop": "#6fb6ea",
+   "stars": 0,
+   "elements": []
+  },
+  {
+   "title": "Page 2",
+   "subtitle": "",
+   "paper": {
+    "color": "#e9d7a8"
+   },
+   "sky": "#cfeaff",
+   "skyTop": "#6fb6ea",
+   "stars": 0,
+   "elements": []
+  },
+  {
+   "title": "Page 3",
+   "subtitle": "",
+   "paper": {
+    "color": "#e9d7a8"
+   },
+   "sky": "#cfeaff",
+   "skyTop": "#6fb6ea",
+   "stars": 0,
+   "elements": []
+  },
+  {
+   "title": "Page 4",
+   "subtitle": "",
+   "paper": {
+    "color": "#e9d7a8"
+   },
+   "sky": "#cfeaff",
+   "skyTop": "#6fb6ea",
+   "stars": 0,
+   "elements": []
+  },
+  {
+   "title": "Page 5",
+   "subtitle": "",
+   "paper": {
+    "color": "#e9d7a8"
+   },
+   "sky": "#cfeaff",
+   "skyTop": "#6fb6ea",
+   "stars": 0,
+   "elements": []
+  }
+ ]
+}

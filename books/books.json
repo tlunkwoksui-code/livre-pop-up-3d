@@ -10,5 +10,17 @@
   ],
   "cover": "#1f3a6b",
   "ink": "#f3d27a"
+ },
+ {
+  "id": "mon-pei",
+  "title": "Mon péi in tablo",
+  "subtitle": "",
+  "author": "",
+  "back": [
+   "Edition Livre Vignette",
+   "Auteur : Teddy LKS"
+  ],
+  "cover": "#2f6b3f",
+  "ink": "#e9d3a1"
  }
 ]
