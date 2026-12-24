@@ -1,0 +1,136 @@
+{
+ "version": 1,
+ "bookId": "voyage",
+ "built": 1798117509,
+ "title": "Voyage en aquarelle",
+ "author": "",
+ "cover": "#1d6f8f",
+ "ink": "#f6e3b4",
+ "back": [
+  "Edition Livre Vignette",
+  "Auteur : Teddy LKS"
+ ],
+ "pages": [
+  {
+   "title": "Page 1",
+   "subtitle": "France",
+   "paper": {
+    "color": "#f4ecdc"
+   },
+   "sky": "#8fc6ea",
+   "skyTop": "#2f7fd0",
+   "stars": 0,
+   "scene": "france",
+   "elements": []
+  },
+  {
+   "title": "Page 2",
+   "subtitle": "Égypte",
+   "paper": {
+    "color": "#f4ecdc"
+   },
+   "sky": "#f3d9a0",
+   "skyTop": "#2d8fd0",
+   "stars": 0,
+   "scene": "egypte",
+   "elements": []
+  },
+  {
+   "title": "Page 3",
+   "subtitle": "Chine",
+   "paper": {
+    "color": "#f4ecdc"
+   },
+   "sky": "#cfe3e6",
+   "skyTop": "#4f8fb0",
+   "stars": 0,
+   "scene": "chine",
+   "elements": []
+  },
+  {
+   "title": "Page 4",
+   "subtitle": "Japon",
+   "paper": {
+    "color": "#f4ecdc"
+   },
+   "sky": "#f6dde3",
+   "skyTop": "#8cc3e8",
+   "stars": 0,
+   "scene": "japon",
+   "elements": []
+  },
+  {
+   "title": "Page 5",
+   "subtitle": "États-Unis",
+   "paper": {
+    "color": "#f4ecdc"
+   },
+   "sky": "#a9d6f0",
+   "skyTop": "#1f63b8",
+   "stars": 0,
+   "scene": "usa",
+   "elements": []
+  },
+  {
+   "title": "Page 6",
+   "subtitle": "États-Unis — Mont Rushmore",
+   "paper": {
+    "color": "#f4ecdc"
+   },
+   "sky": "#9fd0ef",
+   "skyTop": "#1d5fb5",
+   "stars": 0,
+   "scene": "rushmore",
+   "elements": []
+  },
+  {
+   "title": "Page 7",
+   "subtitle": "Italie",
+   "paper": {
+    "color": "#f4ecdc"
+   },
+   "sky": "#c9e8f2",
+   "skyTop": "#3d9ad6",
+   "stars": 0,
+   "scene": "italie",
+   "elements": []
+  },
+  {
+   "title": "Page 8",
+   "subtitle": "Inde",
+   "paper": {
+    "color": "#f4ecdc"
+   },
+   "sky": "#f8dcb0",
+   "skyTop": "#3a9be0",
+   "stars": 0,
+   "scene": "inde",
+   "elements": []
+  },
+  {
+   "title": "Page 9",
+   "subtitle": "Brésil",
+   "paper": {
+    "color": "#f4ecdc"
+   },
+   "sky": "#bfe6f5",
+   "skyTop": "#2a86d6",
+   "stars": 0,
+   "scene": "bresil",
+   "elements": []
+  },
+  {
+   "title": "Page 10",
+   "subtitle": "Irlande",
+   "paper": {
+    "color": "#f4ecdc"
+   },
+   "sky": "#cde6f2",
+   "skyTop": "#3a7fc8",
+   "stars": 0,
+   "scene": "irlande",
+   "elements": []
+  }
+ ],
+ "savedAt": 1798117509065
+}

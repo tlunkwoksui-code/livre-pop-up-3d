@@ -22,5 +22,17 @@
   ],
   "cover": "#2f6b3f",
   "ink": "#e9d3a1"
+ },
+ {
+  "id": "voyage",
+  "title": "Voyage en aquarelle",
+  "subtitle": "",
+  "author": "",
+  "back": [
+   "Edition Livre Vignette",
+   "Auteur : Teddy LKS"
+  ],
+  "cover": "#1d6f8f",
+  "ink": "#f6e3b4"
  }
 ]
